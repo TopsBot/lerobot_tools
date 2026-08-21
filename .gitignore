@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.cache/
+.pytest_cache/
+
+# generated conversion / NPU artifacts
+*.nb
+*.onnx
+*.nbg
+nbg_output/
+*_nbg_unify/
+calib/
+calib_npy/
+reference/*.npz
+reports/
+
+# checkpoints, datasets, logs
+*.safetensors
+checkpoints/
+outputs/
+*.tar.gz
+*.swap

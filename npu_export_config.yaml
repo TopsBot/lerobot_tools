@@ -1,0 +1,17 @@
+# NPU 导出配置
+# 使用方法: python export_npu_actpolicy.py --config npu_export_config.yaml
+
+# ========== LeRobot参数 ==========
+dataset:
+  repo_id: "local/dataset"   # 占位；本地数据集以 root 为准
+  root: "/path/to/dataset"   # 数据集路径（必需修改）
+
+policy:
+  type: "act"
+  device: "cpu"
+
+# ========== NPU导出参数 ==========
+act_path: "/path/to/pretrained_model"   # ACT checkpoint（必需修改）
+export_path: "npu_export_output"
+cal_num: 200
+onnx_sim: true
